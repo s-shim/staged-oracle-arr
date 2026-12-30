@@ -148,3 +148,5 @@ Three analysis scripts were added to `scripts/` afterwards. They only read the s
   of the four final Phase-2 patterns (`python3 scripts/recount_final.py phase2_sym_ppf14_s8start`).
 - `scripts/diag_recompute.py`: ridge-regression diagnostics of the manuscript section on cheap predictors
   (`python3 scripts/diag_recompute.py .`).
+- `scripts/oracle_recheck.py`: re-evaluation of the two source patterns and of the first PPF1.6 call with the release oracle
+  (`PYTHONPATH=. python3 scripts/oracle_recheck.py ppf14`, `ppf16` or `ppf16start`; one complete DRAGON5 run each, about 2 h; needs `DRAGON5_EXE` and `DRAGON5_LIBRARY`).
