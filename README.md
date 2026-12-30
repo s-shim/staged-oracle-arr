@@ -135,3 +135,16 @@ MIT, see `LICENSE`.
 ## Citation
 
 To be added when the paper is available.
+
+## Scripts added after the submission tag
+
+The tag `v1.0-submission` marks the code and data used for the numbers in the manuscript.
+Three analysis scripts were added to `scripts/` afterwards. They only read the stored data
+(unchanged since the tag) and the code of the tagged commit:
+
+- `scripts/stress_rounding.py`: constraint stress test of the greedy rounding rule
+  (`python3 scripts/stress_rounding.py --n 2000 --seed 0` from the repository root, with `PYTHONPATH=.`).
+- `scripts/recount_final.py`: independent recount of E, N_GAD, adjacency, symmetry, k_inf, PPF and CL
+  of the four final Phase-2 patterns (`python3 scripts/recount_final.py phase2_sym_ppf14_s8start`).
+- `scripts/diag_recompute.py`: ridge-regression diagnostics of the manuscript section on cheap predictors
+  (`python3 scripts/diag_recompute.py .`).
