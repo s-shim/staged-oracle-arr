@@ -139,7 +139,7 @@ To be added when the paper is available.
 ## Scripts added after the submission tag
 
 The tag `v1.0-submission` marks the code and data used for the numbers in the manuscript.
-Three analysis scripts were added to `scripts/` afterwards. They only read the stored data
+Four analysis scripts were added to `scripts/` afterwards. They only read the stored data
 (unchanged since the tag) and the code of the tagged commit:
 
 - `scripts/stress_rounding.py`: constraint stress test of the greedy rounding rule
